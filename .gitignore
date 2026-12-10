@@ -1,0 +1,11 @@
+# Ambientes e caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.pyc
+.DS_Store
+# Modelos binários locais e arquivos experimentais
+resultados_demencia/*.joblib
+resultados_demencia/*.png
+resultados_demencia/*.pdf

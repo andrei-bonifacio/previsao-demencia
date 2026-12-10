@@ -1,0 +1,30 @@
+{
+  "projeto": "OASIS-2 - classificacao de CDR > 0 na sessao",
+  "alvo": "CDR > 0",
+  "unidade_observacao": "sessao",
+  "unidade_divisao_cv": "Subject ID",
+  "semente": 42,
+  "treino_pacientes": 120,
+  "teste_pacientes": 30,
+  "treino_sessoes": 301,
+  "teste_sessoes": 72,
+  "conjunto_features": "Completo",
+  "features": [
+    "Age",
+    "EDUC",
+    "SES",
+    "M/F",
+    "MMSE",
+    "eTIV",
+    "nWBV"
+  ],
+  "modelo": "Regressão logística",
+  "hiperparametros": {
+    "modelo__C": 1.0
+  },
+  "limiar": 0.34,
+  "versao_python": "3.13.5",
+  "versao_pandas": "2.2.3",
+  "versao_sklearn": "1.8.0",
+  "nota": "Exercicio exploratorio; nao validado clinicamente; nao preve risco futuro."
+}
