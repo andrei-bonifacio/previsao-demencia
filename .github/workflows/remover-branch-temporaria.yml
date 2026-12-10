@@ -1,0 +1,16 @@
+name: Remover branch temporária integrada
+on:
+  push:
+    branches: [main]
+jobs:
+  remover-temporaria:
+    runs-on: ubuntu-latest
+    if: github.repository == 'andrei-bonifacio/previsao-demencia'
+    permissions:
+      contents: write
+    steps:
+      - name: Excluir branch temporária já incorporada à main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X DELETE "repos/${GITHUB_REPOSITORY}/git/refs/heads/feat/revisao-metodologica-oasis2"
